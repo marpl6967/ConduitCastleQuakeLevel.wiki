@@ -1,4 +1,4 @@
-# * Max Height:
+#* Max Height:
 # * Min Height To Shoot:
 # * Min Path Width:
 # * Max Jump Height:

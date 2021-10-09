@@ -1,8 +1,8 @@
-#* Max Height:
-# * Min Height To Shoot:
-# * Min Path Width:
-# * Max Jump Height:
-# * Min Jump Height:
-# * Min Jump Length:
-# * Max Jump Length:
+#* Max Height For Full Cover: 4-5 16 Grid Units
+# * Min Height To Shoot Over Cover: 2 16 Grid Units
+# * Min Path Width: 
+# * Max Jump Height: 2 16 Grid Units
+# * Min Jump Height: 1 16 Grid Units
+# * Min Jump Length: 8 16 Grid Units
+# * Max Jump Length: 10 16 Grid Units
 

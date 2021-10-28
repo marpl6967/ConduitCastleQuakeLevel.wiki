@@ -13,4 +13,4 @@ For some areas of the map, I wanted to make sure the lighting was good so that p
 
 
 
-Overall, with a way for players to have a visual que in knowing where they are in a room, unique lighting that affected how players would play in some areas, and lighting that allowed players to see where enemies and objects were, my lighting serves to both help players plan things out better in order to win a deathmatch, but also allows them to figure out where things are and add tension in fights.
+Overall, with a way for players to have a visual que in knowing where they are in a room, unique lighting that affected how players would play in some areas, and lighting that allowed players to see where enemies and objects were, my lighting serves to both help players plan things out better in order to win a deathmatch, but also allows them to figure out where things are and add tension in fights. Just like with Romero's rule on lights, different lighting in areas allows players to know when a space is changed, and that there will be something different in that space they have to account for in their actions as they play trough the space.

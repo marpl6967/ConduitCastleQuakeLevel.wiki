@@ -4,7 +4,7 @@ Since my last iteration of the second playtesting of my level, I got back much m
 
 ![Critique 1](https://github.com/marpl6967/ConduitCastleQuakeLevel/blob/main/Screenshot%20(142).png)
 
-![Critique 2](https://github.com/marpl6967/ConduitCastleQuakeLevel/blob/main/Screenshot%20(143).png)
+![Critique 2](https://github.com/marpl6967/ConduitCastleQuakeLevel/blob/main/Screenshot%20(146).png)
 
 ## Takeaways
 

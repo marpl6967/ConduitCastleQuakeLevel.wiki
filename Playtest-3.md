@@ -8,7 +8,7 @@ Since my last iteration of the second playtesting of my level, I got back much m
 
 ## Takeaways
 
-
+Overall, I know see that my map was way to congested with items such as health and ammo, and lacking in others like armor or gun variety, so that is something that has to rectified asap. Another clear takeaway was that I needed to cut down on the size of my map, since people were struggling to find one another and engage one another in combat. These issues will be addressed in the next iteration of my map, and I hope that my fixes will prevent these issues from becoming to relevant again.
 
 
 

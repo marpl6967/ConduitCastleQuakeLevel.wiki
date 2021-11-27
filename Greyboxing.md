@@ -8,4 +8,4 @@ This is one of my parts of the map. It is a larger area of confrontation, and ac
 
 Video for a more detailed analysis of the grey-boxed area below:
 
-[![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=OgWpIAoNcM&t=4s)](https://youtu.be/OgWpIAoNcM&t=4s)
+[![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=OgWpIAoNcM&t=4s)](https://www.youtube.com/watch?v=dxBHYpmLbjM)
